@@ -28,6 +28,7 @@ Class=Registry; ..\cRegistry.cls
 Class=CString; ..\CString.cls
 Module=ComputerToolsFrei; ..\ComputerToolsFrei.bas
 Module=InsKorrMod; ..\InsKorrMod.bas
+Module=Fehlerbehandlung; ..\Fehlerbehandlung.bas
 IconForm="fürIcon"
 Startup="Sub Main"
 HelpFile=""
